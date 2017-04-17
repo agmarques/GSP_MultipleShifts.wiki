@@ -6,4 +6,9 @@
 
 ![f1]
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\begin{alignat}{2}
+\min_{\{\mathbf{S} ^{(k)}\}_{k=1}^K} \
+\sum_{\forall ~k}\|\mathbf{S} ^{(k)}\|_0\;+\sum_{\forall~ k\neq k'} \lambda W_{k,k'}d(\mathbf{S} ^{(k)},\mathbf{S} ^{(k')})                                     \nonumber\\ 
+\mathrm{\;\;s. \;t. }  \mathbf{\Sigma} ^{(k)}\mathbf{S} ^{(k)} = \mathbf{S} ^{(k)}\mathbf{\Sigma} ^{(k)},  \;\;
+\mathbf{S} ^{(k)} \in \ccalS^{(k)}, \;\; \forall \;k. 
+\end{alignat} 
