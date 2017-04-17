@@ -4,7 +4,4 @@
 
 ## Main matter and problem formulation 
 
-<math> \min_{\{\mathbf{S} ^{(k)}\}_{k=1}^K} \
-\sum_{\forall ~k}\|\mathbf{S} ^{(k)}\|_0\;+\sum_{\forall~ k\neq k'} \lambda W_{k,k'}d(\mathbf{S} ^{(k)},\mathbf{S} ^{(k')})                                     \nonumber\\ 
-\mathrm{\;\;s. \;t. }  \mathbf{\Sigma} ^{(k)}\mathbf{S} ^{(k)} = \mathbf{S} ^{(k)}\mathbf{\Sigma} ^{(k)},  \;\;
-\mathbf{S} ^{(k)} \in \ccalS^{(k)}, \;\; \forall \;k. <\math>
+<math> e^3 <\math>
