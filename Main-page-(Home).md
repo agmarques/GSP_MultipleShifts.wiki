@@ -4,7 +4,7 @@
 
 ## Main matter and problem formulation 
 
-![f1]
+<a href="https://www.codecogs.com/eqnedit.php?latex=\min_{\{\mathbf{S}&space;^{(k)}\}_{k=1}^K}&space;\&space;\sum_{\forall&space;~k}\|\mathbf{S}&space;^{(k)}\|_0\;&plus;\sum_{\forall~&space;k\neq&space;k'}&space;\lambda&space;W_{k,k'}d(\mathbf{S}&space;^{(k)},\mathbf{S}&space;^{(k')})&space;\nonumber\\&space;\mathrm{\;\;s.&space;\;t.&space;}&space;\mathbf{\Sigma}&space;^{(k)}\mathbf{S}&space;^{(k)}&space;=&space;\mathbf{S}&space;^{(k)}\mathbf{\Sigma}&space;^{(k)},&space;\;\;&space;\mathbf{S}&space;^{(k)}&space;\in&space;\ccalS^{(k)},&space;\;\;&space;\forall&space;\;k." target="_blank"><img src="https://latex.codecogs.com/gif.latex?\min_{\{\mathbf{S}&space;^{(k)}\}_{k=1}^K}&space;\&space;\sum_{\forall&space;~k}\|\mathbf{S}&space;^{(k)}\|_0\;&plus;\sum_{\forall~&space;k\neq&space;k'}&space;\lambda&space;W_{k,k'}d(\mathbf{S}&space;^{(k)},\mathbf{S}&space;^{(k')})&space;\nonumber\\&space;\mathrm{\;\;s.&space;\;t.&space;}&space;\mathbf{\Sigma}&space;^{(k)}\mathbf{S}&space;^{(k)}&space;=&space;\mathbf{S}&space;^{(k)}\mathbf{\Sigma}&space;^{(k)},&space;\;\;&space;\mathbf{S}&space;^{(k)}&space;\in&space;\ccalS^{(k)},&space;\;\;&space;\forall&space;\;k." title="\min_{\{\mathbf{S} ^{(k)}\}_{k=1}^K} \ \sum_{\forall ~k}\|\mathbf{S} ^{(k)}\|_0\;+\sum_{\forall~ k\neq k'} \lambda W_{k,k'}d(\mathbf{S} ^{(k)},\mathbf{S} ^{(k')}) \nonumber\\ \mathrm{\;\;s. \;t. } \mathbf{\Sigma} ^{(k)}\mathbf{S} ^{(k)} = \mathbf{S} ^{(k)}\mathbf{\Sigma} ^{(k)}, \;\; \mathbf{S} ^{(k)} \in \ccalS^{(k)}, \;\; \forall \;k." /></a>
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\begin{alignat}{2}
 \min_{\{\mathbf{S} ^{(k)}\}_{k=1}^K} \
